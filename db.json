@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "b54a",
+      "name": "sneha",
+      "email": "snehadevarmani123@gmail.com",
+      "password": "sneha123"
+    },
+    {
+      "id": "f237",
+      "name": "sneha",
+      "email": "snehadevarmani123@gmail.com",
+      "password": "sneha123"
+    }
+  ],
+  "todos": []
+}
